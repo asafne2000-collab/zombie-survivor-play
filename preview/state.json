@@ -2,16 +2,16 @@
   "prs": {
     "71": {
       "headSha": "298ed0dc7fc70f1652a1ab768b9c92d0d087bf6e",
-      "mainSha": "73a727dfc49475ee038b8afecbf0ba719e2add3f",
+      "mainSha": "9832a61edaea564c4a72c4432f85a82a5d2535f2",
       "branch": "asaf/security-audit",
       "title": "Security and safety audit report (docs only, do not merge yet)",
       "pushedAt": "2026-10-31T23:53:08.026Z",
       "status": "ok",
-      "builtAt": "2026-12-03T16:16:02.380Z"
+      "builtAt": "2026-12-05T13:18:18.426Z"
     },
     "101": {
       "headSha": "de9377b143b5697ba9d8328f517cdaed88a761dd",
-      "mainSha": "73a727dfc49475ee038b8afecbf0ba719e2add3f",
+      "mainSha": "9832a61edaea564c4a72c4432f85a82a5d2535f2",
       "branch": "asaf/mac-setup",
       "title": "Mac setup: dev scripts work on Mac and Windows",
       "pushedAt": "2026-11-11T23:17:19.856Z",
@@ -19,21 +19,12 @@
       "conflict": [
         "scripts/app-art.mjs"
       ]
-    },
-    "123": {
-      "headSha": "c88687153347bb08e472d4e27ba83c6663454e09",
-      "mainSha": "73a727dfc49475ee038b8afecbf0ba719e2add3f",
-      "branch": "itay/cloud-save-android",
-      "title": "Cloud save part B: Google Play Games in the Android app (1.0.4)",
-      "pushedAt": "2026-12-05T13:16:19.926Z",
-      "status": "ok",
-      "builtAt": "2026-12-05T13:16:19.926Z"
     }
   },
   "general": {
-    "key": "pr123:c88687153347bb08e472d4e27ba83c6663454e09:73a727dfc49475ee038b8afecbf0ba719e2add3f",
-    "pr": 123,
-    "label": "PR #123 itay/cloud-save-android",
-    "at": "2026-12-05T13:16:19.926Z"
+    "key": "pr71:298ed0dc7fc70f1652a1ab768b9c92d0d087bf6e:9832a61edaea564c4a72c4432f85a82a5d2535f2",
+    "pr": 71,
+    "label": "PR #71 asaf/security-audit",
+    "at": "2026-12-05T13:18:18.426Z"
   }
 }
